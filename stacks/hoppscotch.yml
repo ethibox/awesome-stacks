@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: hoppscotch/hoppscotch:${VERSION:-2026.10.1}
+    image: hoppscotch/hoppscotch:${VERSION:-2026.11.1}
     command: ['sh', '-c', 'pnpm exec prisma migrate deploy && exec node /usr/src/app/aio_run.mjs']
     environment:
       - DATABASE_URL=postgresql://hoppscotch:${POSTGRES_PASSWORD:-myp@ssw0rd}@postgres:5432/hoppscotch

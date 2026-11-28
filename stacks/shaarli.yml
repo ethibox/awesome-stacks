@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/shaarli/shaarli:${VERSION:-v0.16.10}
+    image: ghcr.io/shaarli/shaarli:${VERSION:-v0.16.11}
     volumes:
       - ${VOLUME_PATH}data:/var/www/shaarli/data
       - ${VOLUME_PATH}cache:/var/www/shaarli/cache

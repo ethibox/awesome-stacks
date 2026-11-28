@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: discourse/discourse:${VERSION:-2026.7.6}
+    image: discourse/discourse:${VERSION:-2026.7.7}
     command:
       - /bin/bash
       - -ec

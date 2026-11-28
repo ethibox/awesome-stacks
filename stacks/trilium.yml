@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: triliumnext/trilium:${VERSION:-v0.107.0}
+    image: triliumnext/trilium:${VERSION:-v0.108.0}
     volumes:
       - ${VOLUME_PATH}data:/home/node/trilium-data
     deploy:

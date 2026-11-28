@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: b3log/siyuan:${VERSION:-v3.8.11}
+    image: b3log/siyuan:${VERSION:-v3.8.12}
     command: serve
     environment:
       - SIYUAN_WORKSPACE_PATH=/siyuan/workspace

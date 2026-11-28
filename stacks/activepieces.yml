@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/activepieces/activepieces:${VERSION:-0.93.0}
+    image: ghcr.io/activepieces/activepieces:${VERSION:-0.94.0}
     environment:
       - AP_POSTGRES_PORT=5432
       - AP_POSTGRES_HOST=postgres

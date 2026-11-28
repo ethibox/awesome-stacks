@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: langflowai/langflow:${VERSION:-1.13.3}
+    image: langflowai/langflow:${VERSION:-1.13.4}
     environment:
       - LANGFLOW_CONFIG_DIR=/app/langflow
       - LANGFLOW_SAVE_DB_IN_CONFIG_DIR=true

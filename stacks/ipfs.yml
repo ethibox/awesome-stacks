@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ipfs/kubo:${VERSION:-v0.43.1}
+    image: ipfs/kubo:${VERSION:-v0.43.2}
     volumes:
       - ${VOLUME_PATH}ipfs:/data/ipfs
     deploy:

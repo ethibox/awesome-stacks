@@ -3,7 +3,7 @@
 
 services:
   web:
-    image: &image chatwoot/chatwoot:${VERSION:-v4.20.1}
+    image: &image chatwoot/chatwoot:${VERSION:-v4.20.2}
     environment: &environment
       - SECRET_KEY_BASE=${SECRET_KEY_BASE:?} # bundle exec rake secret
       - FRONTEND_URL=https://${DOMAIN:-chatwoot.localhost}

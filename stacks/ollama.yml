@@ -2,7 +2,7 @@
 
 services:
   ollama:
-    image: ollama/ollama:${VERSION:-0.40.17}
+    image: ollama/ollama:${VERSION:-0.40.19}
     volumes:
       - ${VOLUME_PATH}ollama:/root/.ollama
     networks:

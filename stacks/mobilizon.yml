@@ -12,7 +12,7 @@ services:
         condition: on-failure
 
   web:
-    image: ${IMAGE:-kaihuri/mobilizon}:${VERSION:-5.2.4}
+    image: ${IMAGE:-kaihuri/mobilizon}:${VERSION:-5.3.0}
     environment:
       - DOCKER=true
       - MIX_ENV=${MIX_ENV:-prod}

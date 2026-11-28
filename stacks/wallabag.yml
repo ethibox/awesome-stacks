@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: wallabag/wallabag:${VERSION:-2.6.18}
+    image: wallabag/wallabag:${VERSION:-2.6.19}
     volumes:
       - ${VOLUME_PATH}data:/var/www/wallabag/data
     environment:

@@ -2,7 +2,7 @@
 
 services:
   plausible:
-    image: ghcr.io/plausible/community-edition:${VERSION:-v3.2.1}
+    image: ghcr.io/plausible/community-edition:${VERSION:-v3.2.2}
     command: sh -c "/entrypoint.sh db createdb && /entrypoint.sh db migrate && /entrypoint.sh run"
     environment:
       - BASE_URL=https://${DOMAIN:-plausible.localhost}

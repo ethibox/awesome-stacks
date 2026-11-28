@@ -2,7 +2,7 @@
 
 services:
   server:
-    image: &image ghcr.io/goauthentik/server:${VERSION:-2026.8.6}
+    image: &image ghcr.io/goauthentik/server:${VERSION:-2026.8.7}
     environment: &environment
       - AUTHENTIK_REDIS__HOST=redis
       - AUTHENTIK_POSTGRESQL__HOST=postgres

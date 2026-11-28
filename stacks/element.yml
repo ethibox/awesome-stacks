@@ -3,7 +3,7 @@
 
 services:
   web:
-    image: vectorim/element-web:${VERSION:-v1.12.35}
+    image: vectorim/element-web:${VERSION:-v1.12.36}
     user: root
     command:
       - /bin/sh
