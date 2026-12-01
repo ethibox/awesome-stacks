@@ -1977,7 +1977,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mobilizon.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "df0f4357b843b083fd0180ec4089d490508ff7af"
       },
       "env": [
         {
@@ -2017,6 +2017,14 @@
           "name": "SMTP_PASSWORD",
           "label": "SMTP Password",
           "type": "password"
+        },
+        {
+          "name": "MOBILIZON_INSTANCE_SECRET_KEY_BASE",
+          "preset": true
+        },
+        {
+          "name": "MOBILIZON_INSTANCE_SECRET_KEY",
+          "preset": true
         }
       ]
     },
