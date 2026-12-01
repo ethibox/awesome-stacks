@@ -2,7 +2,7 @@
 
 services:
   piwigo:
-    image: lscr.io/linuxserver/piwigo:${VERSION:-14.5.0}
+    image: lscr.io/linuxserver/piwigo:${VERSION:-16.5.0}
     environment:
       - PUID=1000
       - PGID=1000

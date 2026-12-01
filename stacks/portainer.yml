@@ -22,7 +22,7 @@ services:
       - traefik
 
   agent:
-    image: portainer/agent:${VERSION:-2.45.4-alpine}
+    image: portainer/agent:${VERSION:-3.1.0-alpine}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - /var/lib/docker/volumes:/var/lib/docker/volumes

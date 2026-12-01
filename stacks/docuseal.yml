@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: docuseal/docuseal:${VERSION:-2.5.3}
+    image: docuseal/docuseal:${VERSION:-3.4.1}
     environment:
       - FORCE_SSL=${DOMAIN:-docuseal.localhost}
       - DATABASE_URL=postgresql://docuseal:myp%40ssw0rd@postgres:5432/docuseal

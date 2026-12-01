@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: jenkins/jenkins:${VERSION:-2.592}
+    image: jenkins/jenkins:${VERSION:-2.593}
     user: root
     volumes:
       - ${VOLUME_PATH}data:/var/jenkins_home

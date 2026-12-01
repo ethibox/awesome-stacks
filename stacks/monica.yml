@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: monica:${VERSION:-4.1.2-apache}
+    image: monica:${VERSION:-5.0-apache}
     environment:
       - APP_KEY=${APP_KEY:?}
       - APP_URL=https://${DOMAIN:-monica.localhost}

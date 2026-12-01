@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: stonith404/pingvin-share:${VERSION:-v0.29.0}
+    image: stonith404/pingvin-share:${VERSION:-v1.13.0}
     volumes:
       - ${VOLUME_PATH}data:/opt/app/backend/data
     deploy:

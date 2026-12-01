@@ -12,7 +12,7 @@ services:
         condition: on-failure
 
   dolibarr:
-    image: ${IMAGE:-dolibarr/dolibarr}:${VERSION:-20.0.4}
+    image: ${IMAGE:-dolibarr/dolibarr}:${VERSION:-24.0.4}
     environment:
       - DOLI_DB_HOST=mariadb
       - DOLI_DB_NAME=dolibarr

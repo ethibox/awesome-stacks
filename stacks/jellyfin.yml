@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: jellyfin/jellyfin:${VERSION:-10.11.11}
+    image: jellyfin/jellyfin:${VERSION:-12.4}
     volumes:
       - ${VOLUME_PATH}config:/config
       - ${VOLUME_PATH}cache:/cache

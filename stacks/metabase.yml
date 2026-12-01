@@ -2,7 +2,7 @@
 
 services:
   metabase:
-    image: metabase/metabase:${VERSION:-v0.65.7.4}
+    image: metabase/metabase:${VERSION:-v0.65.8}
     environment:
       - MB_DB_TYPE=mysql
       - MB_DB_HOST=mariadb

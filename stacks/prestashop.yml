@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: prestashop/prestashop:${VERSION:-8.2.9}
+    image: prestashop/prestashop:${VERSION:-9.2.1}
     volumes:
       - ${VOLUME_PATH}data:/var/www/html
     environment:
