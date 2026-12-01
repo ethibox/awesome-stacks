@@ -15,13 +15,9 @@ jobs:
   changes:
     runs-on: ubuntu-latest
     outputs:
-      files: ${{ steps.filter.outputs.stacks_files }}
-      ignored: ${{ steps.ignored.outputs.files }}
+      files: ${{ steps.files.outputs.files }}
     steps:
       - uses: actions/checkout@v5
-
-      - id: ignored
-        run: echo "files=$(jq -c . .github/workflows/ignored.json)" >> "$GITHUB_OUTPUT"
 
       - id: filter
         uses: dorny/paths-filter@v3
@@ -31,10 +27,14 @@ jobs:
             stacks:
               - added|modified: 'stacks/*.yml'
 
+      - id: files
+        env:
+          CHANGED: ${{ steps.filter.outputs.stacks_files }}
+        run: echo "files=$(jq -c --argjson changed "$CHANGED" '$changed - .' .github/workflows/ignored.json)" >> "$GITHUB_OUTPUT"
+
   deploy:
     needs: changes
     if: needs.changes.outputs.files != '[]'
-    continue-on-error: ${{ contains(fromJSON(needs.changes.outputs.ignored), matrix.file) }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
