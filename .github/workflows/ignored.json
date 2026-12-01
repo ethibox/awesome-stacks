@@ -5,5 +5,7 @@
   "stacks/ipfs.yml",
   "stacks/siyuan.yml",
   "stacks/coturn.yml",
-  "stacks/solidtime.yml"
+  "stacks/solidtime.yml",
+  "stacks/adminer.yml",
+  "stacks/jenkins.yml"
 ]
