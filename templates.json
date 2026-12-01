@@ -393,7 +393,7 @@
       "id": 9,
       "type": 2,
       "title": "Formbricks",
-      "version": "2.7.2",
+      "version": "3.6.0",
       "categories": [
         "Documents"
       ],
@@ -403,7 +403,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/formbricks.yml",
-        "commit": "3de0c9e22dd73e40a97abeee8a36545261390c57"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -476,7 +476,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/zammad.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -1101,7 +1101,7 @@
       "id": 23,
       "type": 2,
       "title": "Dolibarr",
-      "version": "20.0.4",
+      "version": "24.0.4",
       "categories": [
         "Facturation"
       ],
@@ -1112,7 +1112,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/dolibarr.yml",
-        "commit": "8a9db58cf960718e941a861570ba3057d304e399"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -1150,7 +1150,7 @@
       "id": 25,
       "type": 2,
       "title": "Metabase",
-      "version": "0.65.7.4",
+      "version": "0.65.8",
       "categories": [
         "Statistiques"
       ],
@@ -1160,7 +1160,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/metabase.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -1254,7 +1254,7 @@
       "id": 29,
       "type": 2,
       "title": "Prestashop",
-      "version": "8.2.9",
+      "version": "9.2.1",
       "categories": [
         "Vente"
       ],
@@ -1265,7 +1265,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/prestashop.yml",
-        "commit": "47405c8757c01199c77f80165932549110f708b5"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -1757,7 +1757,7 @@
       "id": 40,
       "type": 2,
       "title": "SnappyMail",
-      "version": "2.38.2.1",
+      "version": "3.2.0",
       "categories": [
         "Communication"
       ],
@@ -1767,7 +1767,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/snappymail.yml",
-        "commit": "9f4949d92af6c4920a29a6543d4cab04abd9033c"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -2420,7 +2420,7 @@
       "id": 54,
       "type": 2,
       "title": "Appsmith",
-      "version": "1.99",
+      "version": "2.7.2",
       "categories": [
         "No-code"
       ],
@@ -2430,14 +2430,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/appsmith.yml",
-        "commit": "d9b81a2c73107e161027ce68f9cc63c3f2d61b9a"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
       "id": 55,
       "type": 2,
       "title": "Dokos",
-      "version": "4.71.3",
+      "version": "5.62.0",
       "categories": [
         "Finance"
       ],
@@ -2448,7 +2448,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/dokos.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -2487,7 +2487,7 @@
       "id": 57,
       "type": 2,
       "title": "Piwigo",
-      "version": "14.5.0",
+      "version": "16.5.0",
       "categories": [
         "Stockage"
       ],
@@ -2498,7 +2498,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/piwigo.yml",
-        "commit": "0eb0ded75b6090a352cc2cc7933e70906d88c23e"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -2519,7 +2519,7 @@
       "id": 58,
       "type": 2,
       "title": "Moodle",
-      "version": "4.5.4",
+      "version": "5.0.2",
       "categories": [],
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/moodle.png",
@@ -2527,7 +2527,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/moodle.yml",
-        "commit": "9b90895ffef701f08a9949f7c508d166fa4f060e"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -2574,7 +2574,7 @@
       "id": 60,
       "type": 2,
       "title": "Memos",
-      "version": "0.31.0",
+      "version": "26.11.3",
       "categories": [
         "Documents"
       ],
@@ -2584,7 +2584,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/memos.yml",
-        "commit": "2971c2dfb85942c286f431d52ff4bdec38a865f0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -2860,7 +2860,7 @@
       "id": 68,
       "type": 2,
       "title": "Twenty",
-      "version": "1.23.9",
+      "version": "2.65.1",
       "categories": [
         "Vente"
       ],
@@ -2871,7 +2871,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/twenty.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -3487,7 +3487,7 @@
       "id": 86,
       "type": 2,
       "title": "Uptime-Kuma",
-      "version": "2.5.12",
+      "version": "2.5.13",
       "categories": [
         "Statistiques"
       ],
@@ -3497,7 +3497,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/uptime-kuma.yml",
-        "commit": "9b90895ffef701f08a9949f7c508d166fa4f060e"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -3539,7 +3539,7 @@
       "id": 89,
       "type": 2,
       "title": "DocuSeal",
-      "version": "2.5.3",
+      "version": "3.4.1",
       "categories": [
         "Documents"
       ],
@@ -3549,7 +3549,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/docuseal.yml",
-        "commit": "e2ae5e6abf7f11acd4179b70ab2e2ea40d1959a1"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4055,7 +4055,7 @@
       "id": 105,
       "type": 2,
       "title": "CryptPad",
-      "version": "4.14.1",
+      "version": "5.2.1",
       "categories": [
         "Documents"
       ],
@@ -4065,7 +4065,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/cryptpad.yml",
-        "commit": "2971c2dfb85942c286f431d52ff4bdec38a865f0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4089,7 +4089,7 @@
       "id": 107,
       "type": 2,
       "title": "Directus",
-      "version": "11.17.4",
+      "version": "12.7.0",
       "categories": [
         "No-code"
       ],
@@ -4099,7 +4099,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/directus.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -4154,7 +4154,7 @@
       "id": 110,
       "type": 2,
       "title": "EspoCRM",
-      "version": "7.5.6",
+      "version": "10.1.5",
       "categories": [
         "Vente"
       ],
@@ -4164,7 +4164,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/espocrm.yml",
-        "commit": "e2ae5e6abf7f11acd4179b70ab2e2ea40d1959a1"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
@@ -4304,7 +4304,7 @@
       "id": 118,
       "type": 2,
       "title": "Forgejo",
-      "version": "12.0.4",
+      "version": "17.0.2",
       "categories": [
         "Développement"
       ],
@@ -4314,7 +4314,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/forgejo.yml",
-        "commit": "a756f14dd811240b2aceaca9f4ad8bc7351822ba"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4369,7 +4369,7 @@
       "id": 121,
       "type": 2,
       "title": "Ghostfolio",
-      "version": "2.255.0",
+      "version": "3.101.0",
       "categories": [
         "Finance"
       ],
@@ -4379,7 +4379,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/ghostfolio.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4580,7 +4580,7 @@
       "id": 132,
       "type": 2,
       "title": "Jackett",
-      "version": "0.25.57",
+      "version": "0.25.66",
       "categories": [
         "Recherche"
       ],
@@ -4590,14 +4590,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jackett.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
       "id": 133,
       "type": 2,
       "title": "Jellyfin",
-      "version": "10.11.11",
+      "version": "12.4",
       "categories": [
         "Stockage"
       ],
@@ -4607,14 +4607,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jellyfin.yml",
-        "commit": "68a32449eb1536756ff5fd3b971762c60ca1f8b5"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
       "id": 134,
       "type": 2,
       "title": "Jenkins",
-      "version": "2.592",
+      "version": "2.593",
       "categories": [
         "Développement"
       ],
@@ -4624,7 +4624,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jenkins.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4690,7 +4690,7 @@
       "id": 138,
       "type": 2,
       "title": "Kutt",
-      "version": "2.7.4",
+      "version": "3.2.6",
       "categories": [
         "Marketing"
       ],
@@ -4700,7 +4700,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/kutt.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -4789,7 +4789,7 @@
       "id": 143,
       "type": 2,
       "title": "Monica",
-      "version": "4.1.2",
+      "version": "5.0",
       "categories": [
         "Social"
       ],
@@ -4799,7 +4799,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/monica.yml",
-        "commit": "1202d35850902d521d8627ff5e5f53e6d0419805"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -5049,7 +5049,7 @@
       "id": 154,
       "type": 2,
       "title": "Pingvin",
-      "version": "0.29.0",
+      "version": "1.13.0",
       "categories": [
         "Stockage"
       ],
@@ -5059,7 +5059,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/pingvin.yml",
-        "commit": "07637c4f2d20f1f51c600afc5df42d9690bd1a51"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -5108,7 +5108,7 @@
       "id": 157,
       "type": 2,
       "title": "Pydio",
-      "version": "2.2.12",
+      "version": "5.1.1",
       "categories": [
         "Stockage"
       ],
@@ -5118,14 +5118,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/pydio.yml",
-        "commit": "e2ae5e6abf7f11acd4179b70ab2e2ea40d1959a1"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
       "id": 158,
       "type": 2,
       "title": "Redmine",
-      "version": "4.2.10",
+      "version": "7.0.3",
       "categories": [
         "Projets"
       ],
@@ -5135,7 +5135,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/redmine.yml",
-        "commit": "2971c2dfb85942c286f431d52ff4bdec38a865f0"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       }
     },
     {
@@ -5193,7 +5193,7 @@
       "id": 162,
       "type": 2,
       "title": "SerpBear",
-      "version": "2.0.7",
+      "version": "3.1.2",
       "categories": [
         "Marketing"
       ],
@@ -5203,7 +5203,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/serpbear.yml",
-        "commit": "5f32c0dbba6d9703105055cca2814bd326680e9f"
+        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
       },
       "env": [
         {
