@@ -1,4 +1,4 @@
-# DOMAIN=example.com docker stack deploy -c mobilizon.yml mobilizon
+# DOMAIN=example.com MOBILIZON_INSTANCE_SECRET_KEY_BASE=$(openssl rand -hex 64) MOBILIZON_INSTANCE_SECRET_KEY=$(openssl rand -hex 64) docker stack deploy -c mobilizon.yml mobilizon
 # mobilizon_ctl users.new "admin@example.com" --admin --password "myp@ssw0rd"
 
 services:
@@ -18,6 +18,8 @@ services:
       - MIX_ENV=${MIX_ENV:-prod}
       - MOBILIZON_INSTANCE_NAME=Mobilizon
       - MOBILIZON_INSTANCE_HOST=${DOMAIN:-mobilizon.localhost}
+      - MOBILIZON_INSTANCE_SECRET_KEY_BASE=${MOBILIZON_INSTANCE_SECRET_KEY_BASE:?}
+      - MOBILIZON_INSTANCE_SECRET_KEY=${MOBILIZON_INSTANCE_SECRET_KEY:?}
       - MOBILIZON_INSTANCE_EMAIL=${ADMIN_EMAIL:-admin@example.com}
       - MOBILIZON_REPLY_EMAIL=${ADMIN_EMAIL:-admin@example.com}
       - MOBILIZON_ADMIN_EMAIL=${ADMIN_EMAIL:-admin@example.com}
