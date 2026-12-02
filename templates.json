@@ -293,7 +293,7 @@
       "id": 7,
       "type": 2,
       "title": "Mastodon",
-      "version": "4.7.6",
+      "version": "4.7.7",
       "categories": [
         "Réseau social"
       ],
@@ -304,7 +304,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mastodon.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "58ee6392618dc608f8258c73d44ba59d5c53d4b6"
       },
       "env": [
         {
