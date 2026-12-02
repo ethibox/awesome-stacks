@@ -1295,7 +1295,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mediawiki.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "e66742ac4e8c9da8cc250bde1597315aa296e267"
       },
       "env": [
         {
