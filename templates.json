@@ -4055,7 +4055,7 @@
       "id": 105,
       "type": 2,
       "title": "CryptPad",
-      "version": "5.2.1",
+      "version": "version-2026.10.2",
       "categories": [
         "Documents"
       ],
@@ -4065,7 +4065,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/cryptpad.yml",
-        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
+        "commit": "6117b3bf82014eb03f8027350292110d7f643b3c"
       }
     },
     {
