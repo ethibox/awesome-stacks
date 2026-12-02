@@ -3,17 +3,22 @@
 services:
   init:
     image: busybox:latest
-    command: chown -R 33:33 /var/www/html
+    command: chown -R 33:33 /images
     volumes:
-      - ${VOLUME_PATH}data:/var/www/html
+      - ${VOLUME_PATH}images:/images
     deploy:
       restart_policy:
         condition: on-failure
 
   app:
     image: mediawiki:${VERSION:-1.46.4}
+    command: sh -c 'find /var/www/html/extra -mindepth 1 -maxdepth 1 -exec ln -s {} extensions/ \; ; exec apache2-foreground'
+    environment:
+      - MW_CONFIG_FILE=/config/LocalSettings.php
     volumes:
-      - ${VOLUME_PATH}data:/var/www/html
+      - ${VOLUME_PATH}config:/config
+      - ${VOLUME_PATH}images:/var/www/html/images
+      - ${VOLUME_PATH}extensions:/var/www/html/extra
     deploy:
       resources:
         limits:
@@ -44,8 +49,10 @@ services:
       - internal
 
 volumes:
-  data:
+  images:
+  config:
   mariadb:
+  extensions:
 
 networks:
   internal:
