@@ -5413,7 +5413,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/coturn.yml",
-        "commit": "556ccc9f56fee9eab27b53fbf4207964bfae6a93"
+        "commit": "968e5a7fb17b2aa6de38ba97cced89c90f20ce60"
       },
       "env": [
         {
