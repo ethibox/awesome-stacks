@@ -12,7 +12,7 @@ services:
         condition: on-failure
 
   web:
-    image: &image ethibox/lufi:${VERSION:-0.07.4}
+    image: &image ethibox/lufi:${VERSION:-0.07.5}
     environment: &environment
       - MAX_DELAY=${MAX_DELAY:-30}
       - SECRET=${SECRET:?}
