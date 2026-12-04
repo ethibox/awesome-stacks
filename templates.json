@@ -1229,7 +1229,7 @@
       "id": 28,
       "type": 2,
       "title": "Jitsi",
-      "version": "stable-11031",
+      "version": "stable-11509",
       "categories": [
         "Communication"
       ],
@@ -1240,7 +1240,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jitsi.yml",
-        "commit": "02796a0c5e8d09c9bfbd2c3ccaae3915d9c1f053"
+        "commit": "b555f9ef5f51dd5ff29101668931eec762517f3f"
       },
       "env": [
         {
