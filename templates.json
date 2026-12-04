@@ -1683,7 +1683,7 @@
       "id": 38,
       "type": 2,
       "title": "Lufi",
-      "version": "0.07.4",
+      "version": "0.07.5",
       "categories": [
         "Stockage"
       ],
@@ -1693,7 +1693,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/lufi.yml",
-        "commit": "8a9db58cf960718e941a861570ba3057d304e399"
+        "commit": "bc8346999f5d660a8b22b4535a7568c4c24d7b27"
       },
       "env": [
         {
