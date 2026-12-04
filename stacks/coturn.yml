@@ -1,15 +1,22 @@
-# DOMAIN=turn.example.com TURN_CREDENTIALS=$(openssl rand -hex 32) docker stack deploy -c coturn.yml coturn
+# DOMAIN=turn.example.com EXTERNAL_IP=$(curl -s ifconfig.me) JITSI_NETWORK=jitsi_internal TURN_CREDENTIALS=$(openssl rand -hex 32) docker stack deploy -c coturn.yml coturn
 
 services:
   coturn:
     image: coturn/coturn:${VERSION:-4.19.2}
-    command: >-
-      --log-file=stdout --listening-port=3478 --no-tls --fingerprint --web-admin-listen-on-workers
-      --use-auth-secret --static-auth-secret=${TURN_CREDENTIALS:?} --realm=${DOMAIN:-turn.localhost}
-      --denied-peer-ip=192.168.0.0-192.168.255.255
-      --denied-peer-ip=172.16.0.0-172.31.255.255
-      --denied-peer-ip=10.0.0.0-10.255.255.255
-      --no-multicast-peers
+    entrypoint: sh -c
+    command:
+      - |
+        jitsi_subnet=$$(getent hosts jvb | cut -d. -f1-3)
+        exec turnserver --log-file=stdout --listening-port=3478 --no-tls --fingerprint --web-admin-listen-on-workers \
+          --use-auth-secret --static-auth-secret=${TURN_CREDENTIALS:?} --realm=${DOMAIN:-turn.localhost} \
+          --external-ip=${EXTERNAL_IP:?} \
+          --allowed-peer-ip=$$jitsi_subnet.0-$$jitsi_subnet.255 \
+          --relay-ip=$$(hostname -I | grep -o "$$jitsi_subnet\.[0-9]*") \
+          --no-tcp-relay \
+          --denied-peer-ip=192.168.0.0-192.168.255.255 \
+          --denied-peer-ip=172.16.0.0-172.31.255.255 \
+          --denied-peer-ip=10.0.0.0-10.255.255.255 \
+          --no-multicast-peers
     deploy:
       resources:
         limits:
@@ -21,8 +28,12 @@ services:
         - traefik.tcp.services.coturn-${NUMBER:-1}.loadbalancer.server.port=3478
     networks:
       - traefik
+      - jitsi
 
 networks:
   traefik:
     external: true
     name: traefik-net
+  jitsi:
+    external: true
+    name: ${JITSI_NETWORK:-jitsi_internal}
