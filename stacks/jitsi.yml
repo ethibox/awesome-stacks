@@ -1,15 +1,25 @@
 # DOMAIN=example.com docker stack deploy -c jitsi.yml jitsi
 
-
 services:
+  init:
+    image: busybox:latest
+    command: chown -R 1000:1000 /web /prosody /jicofo /jvb
+    volumes:
+      - ${VOLUME_PATH}web:/web
+      - ${VOLUME_PATH}jvb:/jvb
+      - ${VOLUME_PATH}jicofo:/jicofo
+      - ${VOLUME_PATH}prosody:/prosody
+    deploy:
+      restart_policy:
+        condition: on-failure
+
   web:
-    image: jitsi/web:${VERSION:-stable-11031}
+    image: ghcr.io/jitsi/web:${VERSION:-stable-11509}
     environment: &environment
       - TZ=Europe/Paris
       - JVB_PORT=${JVB_PORT:-10000}
       - JVB_ADVERTISE_IPS=${JVB_ADVERTISE_IPS}
       - JVB_AUTH_PASSWORD=${JVB_AUTH_PASSWORD}
-      - ENABLE_COLIBRI_WEBSOCKET_UNSAFE_REGEX=1
       - JIBRI_XMPP_PASSWORD=${JIBRI_XMPP_PASSWORD}
       - JIGASI_XMPP_PASSWORD=${JIGASI_XMPP_PASSWORD}
       - JICOFO_AUTH_PASSWORD=${JICOFO_AUTH_PASSWORD}
@@ -21,6 +31,7 @@ services:
       - DISABLE_HTTPS=1
       - ENABLE_AUTH=${ENABLE_AUTH:-0}
       - ENABLE_GUESTS=${ENABLE_GUESTS:-1}
+      - ENABLE_ICE_RESTART=${ENABLE_ICE_RESTART:-1}
       - AUTH_TYPE=${AUTH_TYPE:-internal}
       - TURNS_HOST=${TURNS_HOST}
       - TURNS_PORT=${TURNS_PORT:-443}
@@ -34,16 +45,16 @@ services:
       labels:
         - traefik.enable=true
         - traefik.http.routers.jitsi-${NUMBER:-1}.rule=Host(`${DOMAIN:-jitsi.localhost}`)
-        - traefik.http.services.jitsi-${NUMBER:-1}.loadbalancer.server.port=80
+        - traefik.http.services.jitsi-${NUMBER:-1}.loadbalancer.server.port=8000
     networks:
       - traefik
       - internal
 
   prosody:
-    image: jitsi/prosody:${VERSION:-stable-11031}
+    image: ghcr.io/jitsi/prosody:${VERSION:-stable-11509}
     environment: *environment
     volumes:
-      - ${VOLUME_PATH}prosody:/config
+      - ${VOLUME_PATH}prosody:/var/lib/prosody
     deploy:
       resources:
         limits:
@@ -54,7 +65,7 @@ services:
           - ${XMPP_SERVER:-xmpp.meet.jitsi}
 
   jicofo:
-    image: jitsi/jicofo:${VERSION:-stable-11031}
+    image: ghcr.io/jitsi/jicofo:${VERSION:-stable-11509}
     environment: *environment
     volumes:
       - ${VOLUME_PATH}jicofo:/config
@@ -66,7 +77,7 @@ services:
       - internal
 
   jvb:
-    image: jitsi/jvb:${VERSION:-stable-11031}
+    image: ghcr.io/jitsi/jvb:${VERSION:-stable-11509}
     environment: *environment
     volumes:
       - ${VOLUME_PATH}jvb:/config
