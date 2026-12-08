@@ -3005,7 +3005,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/authentik.yml",
-        "commit": "2c5d011be5a98a9db18eb9e75e039f7f74e69a4d"
+        "commit": "2cd598545674d4cc0798c054d1db9994a44c2cbd"
       },
       "env": [
         {
