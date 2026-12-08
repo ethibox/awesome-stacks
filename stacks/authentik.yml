@@ -4,7 +4,6 @@ services:
   server:
     image: &image ghcr.io/goauthentik/server:${VERSION:-2026.11.0}
     environment: &environment
-      - AUTHENTIK_REDIS__HOST=redis
       - AUTHENTIK_POSTGRESQL__HOST=postgres
       - AUTHENTIK_POSTGRESQL__USER=${POSTGRES_USER:-authentik}
       - AUTHENTIK_POSTGRESQL__NAME=${POSTGRES_DB:-authentik}
@@ -50,19 +49,9 @@ services:
     networks:
       - internal
 
-  redis:
-    image: redis:${REDIS_VERSION:-8-alpine}
-    healthcheck:
-      test: ["CMD", "redis-cli", "ping"]
-    volumes:
-      - ${VOLUME_PATH}redis:/data
-    networks:
-      - internal
-
 volumes:
   templates:
   postgres:
-  redis:
   media:
   certs:
 
