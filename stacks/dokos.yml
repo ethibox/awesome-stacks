@@ -12,7 +12,7 @@ services:
         condition: on-failure
 
   configurator:
-    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.0}
+    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.5}
     entrypoint: /bin/sh -c
     command:
       - >
@@ -32,7 +32,7 @@ services:
       - internal
 
   web:
-    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.0}
+    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.5}
     command: nginx-entrypoint.sh
     environment:
       - BACKEND=backend:8000
@@ -50,14 +50,14 @@ services:
       - traefik
 
   backend:
-    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.0}
+    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.5}
     volumes:
       - ${VOLUME_PATH}sites:/home/frappe/frappe-bench/sites
     networks:
       - internal
 
   websocket:
-    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.0}
+    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.5}
     command: node /home/frappe/frappe-bench/apps/frappe/socketio.js
     volumes:
       - ${VOLUME_PATH}sites:/home/frappe/frappe-bench/sites
@@ -65,7 +65,7 @@ services:
       - internal
 
   scheduler:
-    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.0}
+    image: registry.gitlab.com/dokos/dokos:${VERSION:-v5.62.5}
     command: bench schedule
     volumes:
       - ${VOLUME_PATH}sites:/home/frappe/frappe-bench/sites

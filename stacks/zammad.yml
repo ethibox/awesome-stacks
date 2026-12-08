@@ -13,7 +13,7 @@ services:
         condition: on-failure
 
   zammad-init:
-    image: &image zammad/zammad-docker-compose:${VERSION:-7.3.0-0018}
+    image: &image zammad/zammad-docker-compose:${VERSION:-7.3.1-0031}
     command: ["zammad-init"]
     volumes: &volumes
       - ${VOLUME_PATH}var:/opt/zammad/var

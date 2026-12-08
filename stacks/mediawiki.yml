@@ -11,7 +11,7 @@ services:
         condition: on-failure
 
   app:
-    image: mediawiki:${VERSION:-1.46.4}
+    image: mediawiki:${VERSION:-1.47.0}
     command: sh -c 'find /var/www/html/extra -mindepth 1 -maxdepth 1 -exec ln -s {} extensions/ \; ; exec apache2-foreground'
     environment:
       - MW_CONFIG_FILE=/config/LocalSettings.php

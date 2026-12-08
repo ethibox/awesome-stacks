@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ${IMAGE:-ethibox/ethibox}:${VERSION:-2.23.1}
+    image: ${IMAGE:-ethibox/ethibox}:${VERSION:-2.24.0}
     environment:
       - DATABASE_TYPE=${DATABASE_TYPE:-mariadb}
       - DATABASE_HOST=${DATABASE_HOST:-mariadb}

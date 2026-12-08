@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: redmine:${VERSION:-7.0.3-alpine}
+    image: redmine:${VERSION:-7.0.4-alpine}
     environment:
       - REDMINE_SECRET_KEY_BASE=${REDMINE_SECRET_KEY_BASE:?}
       - REDMINE_DB_POSTGRES=postgres

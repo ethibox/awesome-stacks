@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/karakeep-app/karakeep:${VERSION:-0.35.0}
+    image: ghcr.io/karakeep-app/karakeep:${VERSION:-0.36.0}
     environment:
       - DATA_DIR=/data
       - NEXTAUTH_URL=https://${DOMAIN:-karakeep.localhost}

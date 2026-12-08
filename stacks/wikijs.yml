@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: requarks/wiki:${VERSION:-3.7.0}
+    image: requarks/wiki:${VERSION:-3.8.1}
     environment:
       - DB_HOST=postgres
       - DB_USER=wikijs

@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: &image twentycrm/twenty:${VERSION:-v2.65.1}
+    image: &image twentycrm/twenty:${VERSION:-v2.71.0}
     environment: &environment
       - PORT=3000
       - PG_DATABASE_URL=postgres://twenty:mypassw0rd@{{ index .Service.Labels "com.docker.stack.namespace" }}_postgres:5432/${POSTGRES_DB:-twenty}

@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: nfrastack/freescout:${VERSION:-2.2.27}
+    image: nfrastack/freescout:${VERSION:-2.2.28}
     volumes:
       - ${VOLUME_PATH}data:/data
       - ${VOLUME_PATH}logs:/logs

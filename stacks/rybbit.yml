@@ -2,7 +2,7 @@
 
 services:
   backend:
-    image: ghcr.io/rybbit-io/rybbit-backend:${VERSION:-v2.9.3}
+    image: ghcr.io/rybbit-io/rybbit-backend:${VERSION:-v2.10.0}
     environment:
       - NODE_ENV=production
       - BASE_URL=https://${DOMAIN:-rybbit.localhost}
@@ -31,7 +31,7 @@ services:
       - traefik
 
   client:
-    image: ghcr.io/rybbit-io/rybbit-client:${VERSION:-v2.9.3}
+    image: ghcr.io/rybbit-io/rybbit-client:${VERSION:-v2.10.0}
     environment:
       - NEXT_PUBLIC_BACKEND_URL=https://${DOMAIN:-rybbit.localhost}
     deploy:

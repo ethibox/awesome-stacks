@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: actualbudget/actual-server:${VERSION:-26.11.0}
+    image: actualbudget/actual-server:${VERSION:-26.12.0}
     volumes:
       - ${VOLUME_PATH}data:/data
     deploy:
