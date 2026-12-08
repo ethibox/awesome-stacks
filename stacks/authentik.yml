@@ -12,6 +12,7 @@ services:
       - AUTHENTIK_SECRET_KEY=${AUTHENTIK_SECRET_KEY:?}
       - AUTHENTIK_BOOTSTRAP_PASSWORD=${ADMIN_PASSWORD:?}
       - AUTHENTIK_BOOTSTRAP_EMAIL=${ADMIN_EMAIL:-admin@example.com}
+      - AUTHENTIK_WEB__BASE_URL=https://${DOMAIN:-authentik.localhost}
     command: server
     volumes:
       - ${VOLUME_PATH}media:/media
