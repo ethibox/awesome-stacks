@@ -7,5 +7,6 @@
   "stacks/coturn.yml",
   "stacks/solidtime.yml",
   "stacks/adminer.yml",
+  "stacks/registry.yml",
   "stacks/jenkins.yml"
 ]
