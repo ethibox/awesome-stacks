@@ -24,7 +24,7 @@ services:
       - traefik
 
   app:
-    image: &image matomo:${VERSION:-5.14.3-fpm-alpine}
+    image: &image matomo:${VERSION:-6.0.0-fpm-alpine}
     environment: &environment
       - MATOMO_DATABASE_USERNAME=matomo
       - MATOMO_DATABASE_DBNAME=matomo
