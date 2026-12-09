@@ -12,7 +12,7 @@ services:
         condition: on-failure
 
   web:
-    image: &image ghcr.io/mastodon/mastodon:${VERSION:-v4.7.7}
+    image: &image ghcr.io/mastodon/mastodon:${VERSION:-v5.0.0}
     environment: &environment
       - LOCAL_DOMAIN=${DOMAIN:-mastodon.localhost}
       - SINGLE_USER_MODE=${SINGLE_USER_MODE:-false}
@@ -54,7 +54,7 @@ services:
       - internal
 
   streaming:
-    image: ghcr.io/mastodon/mastodon-streaming:${VERSION:-v4.7.7}
+    image: ghcr.io/mastodon/mastodon-streaming:${VERSION:-v5.0.0}
     environment: *environment
     healthcheck:
       test: ["CMD-SHELL", "wget -q --spider --proxy=off localhost:4000/api/v1/streaming/health || exit 1"]
