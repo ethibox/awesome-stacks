@@ -4909,7 +4909,7 @@
       "id": 148,
       "type": 2,
       "title": "OpenProject",
-      "version": "17.9.10",
+      "version": "18.0.1",
       "categories": [
         "Projets"
       ],
@@ -4919,7 +4919,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/openproject.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "5dd7dac0b8314a9d3282c5024cadd07817b95ab9"
       },
       "env": [
         {
