@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: openproject/openproject:${VERSION:-17.9.10}
+    image: openproject/openproject:${VERSION:-18.0.1}
     environment:
       - SECRET_KEY_BASE=${SECRET_KEY_BASE:?}
       - OPENPROJECT_HOST__NAME=${DOMAIN:-openproject.localhost}
