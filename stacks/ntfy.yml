@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: binwiederhier/ntfy:${VERSION:-v2.38.3}
+    image: binwiederhier/ntfy:${VERSION:-v2.38.4}
     entrypoint: /bin/sh
     command:
       - -c

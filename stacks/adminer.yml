@@ -2,7 +2,7 @@
 
 services:
   adminer:
-    image: adminer:${VERSION:-6.3.1}
+    image: adminer:${VERSION:-6.3.2}
     environment:
       - ADMINER_PLUGINS=dark-switcher
     deploy:

@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: linuxserver/jackett:${VERSION:-0.25.109}
+    image: linuxserver/jackett:${VERSION:-0.25.112}
     volumes:
       - ${VOLUME_PATH}config:/config 
     deploy:
