@@ -2,11 +2,12 @@
 
 services:
   affine:
-    image: &image ghcr.io/toeverything/affine:${VERSION:-0.27.4}
-    volumes: &volumes
+    image: ghcr.io/toeverything/affine:${VERSION:-0.27.4}
+    command: ['sh', '-c', 'node ./scripts/self-host-predeploy.js && exec node ./dist/main.js']
+    volumes:
       - ${VOLUME_PATH}storage:/root/.affine/storage
       - ${VOLUME_PATH}config:/root/.affine/config
-    environment: &environment
+    environment:
       - REDIS_SERVER_HOST=redis
       - AFFINE_INDEXER_ENABLED=false
       - AFFINE_SERVER_HOST=${DOMAIN:-affine.localhost}
@@ -20,17 +21,6 @@ services:
     networks:
       - internal
       - traefik
-
-  migration:
-    image: *image
-    volumes: *volumes
-    environment: *environment
-    command: ['sh', '-c', 'node ./scripts/self-host-predeploy.js']
-    deploy:
-      restart_policy:
-        condition: on-failure
-    networks:
-      - internal
 
   redis:
     image: redis:${REDIS_VERSION:-8-alpine}
