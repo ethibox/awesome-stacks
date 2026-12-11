@@ -3508,14 +3508,13 @@
       "categories": [
         "Documents"
       ],
-      "manual": true,
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/affine.png",
       "website": "https://affine.pro",
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/affine.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "df5212bd3f0470c6eb3455dbc7ff864041b59077"
       }
     },
     {
