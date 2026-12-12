@@ -1,0 +1,28 @@
+# DOMAIN=example.com ENCRYPTION_KEY=$(openssl rand -base64 32) docker stack deploy -c pocketid.yml pocketid
+
+services:
+  web:
+    image: ghcr.io/pocket-id/pocket-id:${VERSION:-v3.0.0}
+    environment:
+      - APP_URL=https://${DOMAIN:-pocketid.localhost}
+      - ENCRYPTION_KEY=${ENCRYPTION_KEY:?}
+      - TRUST_PROXY=true
+      - ANALYTICS_DISABLED=true
+    volumes:
+      - ${VOLUME_PATH}data:/app/data
+    deploy:
+      resources:
+        limits:
+          memory: ${MEMORY_LIMIT:-2G}
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.pocketid-${NUMBER:-1}.rule=Host(`${DOMAIN:-pocketid.localhost}`)
+        - traefik.http.services.pocketid-${NUMBER:-1}.loadbalancer.server.port=1411
+
+volumes:
+  data:
+
+networks:
+  default:
+    external: true
+    name: traefik-net
