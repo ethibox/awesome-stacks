@@ -5421,6 +5421,23 @@
           "preset": true
         }
       ]
+    },
+    {
+      "id": 174,
+      "type": 2,
+      "title": "PocketID",
+      "version": "3.0.0",
+      "categories": [
+        "Sécurité"
+      ],
+      "enabled": true,
+      "logo": "https://ethibox.fr/images/logos/pocketid.png",
+      "website": "https://pocket-id.org",
+      "repository": {
+        "url": "https://github.com/ethibox/awesome-stacks",
+        "stackfile": "stacks/pocketid.yml",
+        "commit": "720d50b1b3360ac458819e4c45a2f89037068b6e"
+      }
     }
   ]
 }
