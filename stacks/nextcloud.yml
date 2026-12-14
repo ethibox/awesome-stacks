@@ -26,7 +26,7 @@ services:
       - traefik
 
   app:
-    image: &image nextcloud:${VERSION:-35.0.3-fpm-alpine}
+    image: &image nextcloud:${VERSION:-35.0.4-fpm-alpine}
     entrypoint: /bin/sh
     command:
       - -c

@@ -2,7 +2,7 @@
 
 services:
   chartbrew:
-    image: razvanilin/chartbrew:${VERSION:-6.0.1}
+    image: razvanilin/chartbrew:${VERSION:-6.0.2}
     environment:
       - CB_API_HOST=0.0.0.0
       - CB_API_PORT=4019
