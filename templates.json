@@ -2831,7 +2831,6 @@
         "Automatisation"
       ],
       "enabled": true,
-      "manual": true,
       "logo": "https://ethibox.fr/images/logos/activepieces.png",
       "website": "https://activepieces.com",
       "repository": {
