@@ -1,0 +1,37 @@
+# DOMAIN=example.com OIDC_ISSUER_URL=https://keycloak.example.com/realms/example CLIENT_ID=example CLIENT_SECRET=xxx COOKIE_SECRET=$(openssl rand -hex 16) docker stack deploy -c oauth2-proxy.yml oauth2-proxy
+
+services:
+  oauth2-proxy:
+    image: quay.io/oauth2-proxy/oauth2-proxy:${VERSION:-v7.15.6}
+    environment:
+      - OAUTH2_PROXY_PROVIDER=oidc
+      - OAUTH2_PROXY_OIDC_ISSUER_URL=${OIDC_ISSUER_URL:?}
+      - OAUTH2_PROXY_CLIENT_ID=${CLIENT_ID:?}
+      - OAUTH2_PROXY_CLIENT_SECRET=${CLIENT_SECRET:?}
+      - OAUTH2_PROXY_COOKIE_SECRET=${COOKIE_SECRET:?}
+      - OAUTH2_PROXY_REDIRECT_URL=https://${DOMAIN:-oauth2-proxy.localhost}/oauth2/callback
+      - OAUTH2_PROXY_HTTP_ADDRESS=0.0.0.0:4180
+      - OAUTH2_PROXY_EMAIL_DOMAINS=*
+      - OAUTH2_PROXY_UPSTREAMS=static://202
+      - OAUTH2_PROXY_REVERSE_PROXY=true
+      - OAUTH2_PROXY_SET_XAUTHREQUEST=true
+      - OAUTH2_PROXY_SKIP_PROVIDER_BUTTON=true
+    deploy:
+      resources:
+        limits:
+          memory: ${MEMORY_LIMIT:-2G}
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.oauth2-proxy-${NUMBER:-1}.rule=Host(`${DOMAIN:-oauth2-proxy.localhost}`) && PathPrefix(`/oauth2/`)
+        - traefik.http.services.oauth2-proxy-${NUMBER:-1}.loadbalancer.server.port=4180
+        - traefik.http.middlewares.oauth2-proxy-${NUMBER:-1}.forwardauth.address=http://oauth2-proxy-${NUMBER:-1}:4180/
+        - traefik.http.middlewares.oauth2-proxy-${NUMBER:-1}.forwardauth.authResponseHeaders=X-Auth-Request-Email
+    networks:
+      default:
+        aliases:
+          - oauth2-proxy-${NUMBER:-1}
+
+networks:
+  default:
+    external: true
+    name: traefik-net
