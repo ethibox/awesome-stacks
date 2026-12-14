@@ -1,0 +1,74 @@
+# DOMAIN=example.com SECRET_KEY_BASE=$(openssl rand -hex 64) docker stack deploy -c loomio.yml loomio
+
+services:
+  web:
+    image: &image loomio/loomio:${VERSION:-3.19.1}
+    environment: &environment
+      - CANONICAL_HOST=${DOMAIN:-loomio.localhost}
+      - PUBLIC_APP_URL=https://${DOMAIN:-loomio.localhost}
+      - SITE_NAME=${SITE_NAME:-Loomio}
+      - SECRET_KEY_BASE=${SECRET_KEY_BASE:?}
+      - DATABASE_URL=postgresql://loomio:myp%40ssw0rd@postgres/loomio
+      - REDIS_CACHE_URL=redis://redis:6379/0
+      - FORCE_SSL=1
+      - ASSUME_SSL=1
+      - SMTP_AUTH=plain
+      - SMTP_SERVER=${SMTP_SERVER}
+      - SMTP_PORT=${SMTP_PORT:-465}
+      - SMTP_DOMAIN=${SMTP_DOMAIN}
+      - SMTP_USERNAME=${SMTP_USERNAME}
+      - SMTP_PASSWORD=${SMTP_PASSWORD}
+      - SMTP_USE_SSL=${SMTP_USE_SSL:-1}
+    volumes: &volumes
+      - ${VOLUME_PATH}storage:/loomio/storage
+      - ${VOLUME_PATH}uploads:/loomio/public/system
+    deploy:
+      resources:
+        limits:
+          memory: ${MEMORY_LIMIT:-2G}
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.loomio-${NUMBER:-1}.rule=Host(`${DOMAIN:-loomio.localhost}`)
+        - traefik.http.services.loomio-${NUMBER:-1}.loadbalancer.server.port=3000
+    networks:
+      - internal
+      - traefik
+
+  worker:
+    image: *image
+    environment: *environment
+    command: bin/jobs start
+    volumes: *volumes
+    networks:
+      - internal
+
+  postgres:
+    image: ${POSTGRES_IMAGE:-postgres}:${POSTGRES_VERSION:-16-alpine}
+    environment:
+      - POSTGRES_DB=loomio
+      - POSTGRES_USER=loomio
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-myp@ssw0rd}
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "loomio"]
+    volumes:
+      - ${VOLUME_PATH}postgres:/var/lib/postgresql/data
+    networks:
+      - internal
+
+  redis:
+    image: redis:${REDIS_VERSION:-8-alpine}
+    networks:
+      - internal
+
+volumes:
+  storage:
+  uploads:
+  postgres:
+
+networks:
+  internal:
+    driver: overlay
+    attachable: true
+  traefik:
+    external: true
+    name: traefik-net
