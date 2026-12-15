@@ -1160,7 +1160,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/metabase.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "f1a07f3a192d496b8fd9bb5db312d19efb4ae409"
       }
     },
     {
@@ -2155,7 +2155,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/grist.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "f1a07f3a192d496b8fd9bb5db312d19efb4ae409"
       },
       "env": [
         {
