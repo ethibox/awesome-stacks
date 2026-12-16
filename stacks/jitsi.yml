@@ -36,6 +36,8 @@ services:
       - TURNS_HOST=${TURNS_HOST}
       - TURNS_PORT=${TURNS_PORT:-443}
       - TURN_CREDENTIALS=${TURN_CREDENTIALS}
+      - JWT_APP_SECRET=${JWT_APP_SECRET}
+      - JWT_APP_ID=${JWT_APP_ID}
     volumes:
       - ${VOLUME_PATH}web:/config
     deploy:
