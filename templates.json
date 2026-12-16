@@ -500,7 +500,7 @@
       "id": 12,
       "type": 2,
       "title": "Peertube",
-      "version": "9.0.0",
+      "version": "9.0.1",
       "categories": [
         "Réseau social"
       ],
@@ -511,7 +511,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/peertube.yml",
-        "commit": "69c4b53467d54b0d942a8bde62092aaf76011708"
+        "commit": "5cafa7d0cf55fde8ad1bdeaa6cdf4f43f336dfc0"
       },
       "env": [
         {
