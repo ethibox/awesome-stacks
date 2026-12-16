@@ -2,7 +2,7 @@
 
 services:
   peertube:
-    image: chocobozzz/peertube:${VERSION:-v9.0.0}
+    image: chocobozzz/peertube:${VERSION:-v9.0.1}
     ports:
       - target: 1935
         published: ${RTMP_PORT:-1935}
