@@ -1240,7 +1240,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jitsi.yml",
-        "commit": "b555f9ef5f51dd5ff29101668931eec762517f3f"
+        "commit": "7f9a4460f227d6bfbccad319bb7e36a46bf1e34b"
       },
       "env": [
         {
