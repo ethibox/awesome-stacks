@@ -1247,6 +1247,15 @@
           "name": "JVB_PORT",
           "value": "10000",
           "preset": true
+        },
+        {
+          "name": "JWT_APP_ID",
+          "label": "JWT app ID"
+        },
+        {
+          "name": "JWT_APP_SECRET",
+          "label": "JWT app secret",
+          "type": "password"
         }
       ]
     },
