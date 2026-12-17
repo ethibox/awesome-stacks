@@ -3628,7 +3628,7 @@
       "id": 92,
       "type": 2,
       "title": "OpenAthlete",
-      "version": "1.13.0",
+      "version": "1.14.0",
       "categories": [
         "Sport"
       ],
@@ -3638,7 +3638,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/openathlete.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "2971807a6e51085ea581eb8cac86eac4e5979b55"
       },
       "env": [
         {
@@ -3716,6 +3716,10 @@
           "name": "ANTHROPIC_API_KEY",
           "label": "Anthropic API Key",
           "type": "password"
+        },
+        {
+          "name": "ALLOWED_IPS",
+          "label": "Allowed IPs (ex: 1.2.3.4/32,10.0.0.0/8)"
         }
       ]
     },
