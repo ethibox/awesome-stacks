@@ -2,7 +2,13 @@
 
 services:
   web:
-    image: ghcr.io/openathleteorg/openathlete-web:${VERSION:-1.13.0}
+    image: ghcr.io/openathleteorg/openathlete-web:${VERSION:-1.14.0}
+    entrypoint: /bin/sh
+    command:
+      - -ec
+      - |
+        sed -i 's/client_max_body_size 25m/client_max_body_size 512m/' /etc/nginx/conf.d/default.conf
+        exec /docker-entrypoint.sh nginx -g 'daemon off;'
     deploy:
       resources:
         limits:
@@ -11,12 +17,14 @@ services:
         - traefik.enable=true
         - traefik.http.routers.openathlete-${NUMBER:-1}.rule=Host(`${DOMAIN:-openathlete.localhost}`)
         - traefik.http.services.openathlete-${NUMBER:-1}.loadbalancer.server.port=80
+        - traefik.http.routers.openathlete-${NUMBER:-1}.middlewares=openathlete-${NUMBER:-1}-ip
+        - traefik.http.middlewares.openathlete-${NUMBER:-1}-ip.ipallowlist.sourcerange=${ALLOWED_IPS:-0.0.0.0/0,::/0}
     networks:
       - internal
       - traefik
 
   api:
-    image: ghcr.io/openathleteorg/openathlete-api:${VERSION:-1.13.0}
+    image: ghcr.io/openathleteorg/openathlete-api:${VERSION:-1.14.0}
     environment:
       - ENV=production
       - NODE_ENV=production
