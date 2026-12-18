@@ -87,7 +87,7 @@
       "id": 2,
       "type": 2,
       "title": "Mattermost",
-      "version": "11.11.5",
+      "version": "11.11.6",
       "categories": [
         "Communication"
       ],
@@ -97,7 +97,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mattermost.yml",
-        "commit": "fa24fd990bc98070e63b6e4d7ca0204916b56de7"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -121,7 +121,7 @@
       "id": 3,
       "type": 2,
       "title": "Kanboard",
-      "version": "1.2.58",
+      "version": "1.2.59",
       "categories": [
         "Projets"
       ],
@@ -131,7 +131,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/kanboard.yml",
-        "commit": "f0e786f5895ff573817df2dd24d9a1c442bce8ad"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -223,7 +223,7 @@
       "id": 5,
       "type": 2,
       "title": "Matomo",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "categories": [
         "Statistiques"
       ],
@@ -233,7 +233,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/matomo.yml",
-        "commit": "0938319713ed8e3a38c0e04a396a02c3be86126d"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -293,7 +293,7 @@
       "id": 7,
       "type": 2,
       "title": "Mastodon",
-      "version": "5.0.1",
+      "version": "5.0.4",
       "categories": [
         "Réseau social"
       ],
@@ -304,7 +304,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mastodon.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -476,7 +476,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/zammad.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -576,7 +576,7 @@
       "id": 13,
       "type": 2,
       "title": "n8n",
-      "version": "2.50.10",
+      "version": "2.50.16",
       "categories": [
         "Automatisation"
       ],
@@ -587,7 +587,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/n8n.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -722,7 +722,7 @@
       "id": 15,
       "type": 2,
       "title": "Chatwoot",
-      "version": "4.20.3",
+      "version": "4.21.0",
       "categories": [
         "Communication"
       ],
@@ -733,7 +733,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/chatwoot.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -804,7 +804,7 @@
       "id": 16,
       "type": 2,
       "title": "Wekan",
-      "version": "13.56",
+      "version": "13.72",
       "categories": [
         "Projets"
       ],
@@ -814,7 +814,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wekan.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -925,7 +925,7 @@
       "id": 18,
       "type": 2,
       "title": "Etherpad",
-      "version": "3.3.26",
+      "version": "3.3.28",
       "categories": [
         "Documents"
       ],
@@ -935,7 +935,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/etherpad.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -956,7 +956,7 @@
       "id": 19,
       "type": 2,
       "title": "Ghost",
-      "version": "6.83.0",
+      "version": "6.84.2",
       "categories": [
         "Site web"
       ],
@@ -966,7 +966,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/ghost.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -993,7 +993,7 @@
       "id": 20,
       "type": 2,
       "title": "Castopod",
-      "version": "1.15.7",
+      "version": "1.15.8",
       "categories": [],
       "manual": true,
       "enabled": true,
@@ -1002,7 +1002,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/castopod.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -1133,7 +1133,7 @@
       "id": 24,
       "type": 2,
       "title": "Element",
-      "version": "1.12.36",
+      "version": "1.12.38",
       "categories": [
         "Communication"
       ],
@@ -1143,14 +1143,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/element.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 25,
       "type": 2,
       "title": "Metabase",
-      "version": "0.65.9.4",
+      "version": "0.66.2",
       "categories": [
         "Statistiques"
       ],
@@ -1160,7 +1160,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/metabase.yml",
-        "commit": "f1a07f3a192d496b8fd9bb5db312d19efb4ae409"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -1263,7 +1263,7 @@
       "id": 29,
       "type": 2,
       "title": "Prestashop",
-      "version": "9.2.1",
+      "version": "9.2.2",
       "categories": [
         "Vente"
       ],
@@ -1274,7 +1274,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/prestashop.yml",
-        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -1293,7 +1293,7 @@
       "id": 30,
       "type": 2,
       "title": "Mediawiki",
-      "version": "1.47.0",
+      "version": "1.47.1",
       "categories": [
         "Documents"
       ],
@@ -1304,7 +1304,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mediawiki.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -1553,7 +1553,7 @@
       "id": 34,
       "type": 2,
       "title": "Wikijs",
-      "version": "3.9.0",
+      "version": "3.10.1",
       "categories": [
         "Documents"
       ],
@@ -1563,7 +1563,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wikijs.yml",
-        "commit": "02275ae2b1152feadad469d1b88a8cd363ceea7b"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -1766,7 +1766,7 @@
       "id": 40,
       "type": 2,
       "title": "SnappyMail",
-      "version": "3.3.1",
+      "version": "3.3.3.1",
       "categories": [
         "Communication"
       ],
@@ -1776,7 +1776,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/snappymail.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -2269,7 +2269,7 @@
       "id": 51,
       "type": 2,
       "title": "Nocobase",
-      "version": "2.2.58",
+      "version": "2.2.62",
       "categories": [
         "No-code"
       ],
@@ -2279,7 +2279,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/nocobase.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -2300,7 +2300,7 @@
       "id": 52,
       "type": 2,
       "title": "Bookstack",
-      "version": "26.09.3",
+      "version": "26.12.1",
       "categories": [
         "Documents"
       ],
@@ -2310,7 +2310,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/bookstack.yml",
-        "commit": "47405c8757c01199c77f80165932549110f708b5"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -2429,7 +2429,7 @@
       "id": 54,
       "type": 2,
       "title": "Appsmith",
-      "version": "2.8.1",
+      "version": "2.8.3",
       "categories": [
         "No-code"
       ],
@@ -2439,14 +2439,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/appsmith.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 55,
       "type": 2,
       "title": "Dokos",
-      "version": "5.62.7",
+      "version": "5.62.10",
       "categories": [
         "Finance"
       ],
@@ -2457,7 +2457,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/dokos.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -2734,7 +2734,7 @@
       "id": 64,
       "type": 2,
       "title": "Rallly",
-      "version": "4.17.3",
+      "version": "4.18.0",
       "categories": [
         "Communication"
       ],
@@ -2744,7 +2744,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/rallly.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -2835,7 +2835,7 @@
       "id": 66,
       "type": 2,
       "title": "Activepieces",
-      "version": "0.94.0",
+      "version": "0.95.0",
       "categories": [
         "Automatisation"
       ],
@@ -2845,14 +2845,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/activepieces.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 67,
       "type": 2,
       "title": "Postiz",
-      "version": "2.26.4",
+      "version": "2.30.0",
       "categories": [
         "Réseau social"
       ],
@@ -2862,14 +2862,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/postiz.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 68,
       "type": 2,
       "title": "Twenty",
-      "version": "2.71.0",
+      "version": "2.74.0",
       "categories": [
         "Vente"
       ],
@@ -2880,7 +2880,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/twenty.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -2987,7 +2987,7 @@
       "id": 73,
       "type": 2,
       "title": "Vikunja",
-      "version": "2.8.0",
+      "version": "2.9.1",
       "categories": [
         "Projets"
       ],
@@ -2997,14 +2997,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/vikunja.yml",
-        "commit": "8a9db58cf960718e941a861570ba3057d304e399"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 74,
       "type": 2,
       "title": "Authentik",
-      "version": "2026.11.0",
+      "version": "2026.11.1",
       "categories": [
         "Sécurité"
       ],
@@ -3014,7 +3014,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/authentik.yml",
-        "commit": "2cd598545674d4cc0798c054d1db9994a44c2cbd"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -3073,7 +3073,7 @@
       "id": 76,
       "type": 2,
       "title": "Collabora",
-      "version": "26.04.6.2.1",
+      "version": "26.04.7.1.1",
       "categories": [
         "Docs"
       ],
@@ -3083,7 +3083,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/collabora.yml",
-        "commit": "f681145064151b695e487ca3f44a2de038572818"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -3251,7 +3251,7 @@
       "id": 81,
       "type": 2,
       "title": "Drawio",
-      "version": "32.8.3",
+      "version": "32.8.8",
       "categories": [
         "Docs"
       ],
@@ -3261,14 +3261,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/drawio.yml",
-        "commit": "02275ae2b1152feadad469d1b88a8cd363ceea7b"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 82,
       "type": 2,
       "title": "Healthchecks",
-      "version": "5.0.3",
+      "version": "5.1",
       "categories": [
         "Statistiques"
       ],
@@ -3278,7 +3278,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/healthchecks.yml",
-        "commit": "e2ae5e6abf7f11acd4179b70ab2e2ea40d1959a1"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -3437,7 +3437,7 @@
       "id": 85,
       "type": 2,
       "title": "Solidtime",
-      "version": "0.24.0",
+      "version": "0.25.0",
       "categories": [
         "Projets"
       ],
@@ -3448,7 +3448,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/solidtime.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -3547,7 +3547,7 @@
       "id": 89,
       "type": 2,
       "title": "DocuSeal",
-      "version": "3.4.2",
+      "version": "3.4.3",
       "categories": [
         "Documents"
       ],
@@ -3557,14 +3557,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/docuseal.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 90,
       "type": 2,
       "title": "EuroOffice",
-      "version": "9.3.8",
+      "version": "9.3.9",
       "categories": [
         "Docs"
       ],
@@ -3574,7 +3574,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/eurooffice.yml",
-        "commit": "010063d4b5cdf747b5bd4060df69fd52e13c7403"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -3628,7 +3628,7 @@
       "id": 92,
       "type": 2,
       "title": "OpenAthlete",
-      "version": "1.14.0",
+      "version": "1.15.0",
       "categories": [
         "Sport"
       ],
@@ -3638,7 +3638,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/openathlete.yml",
-        "commit": "2971807a6e51085ea581eb8cac86eac4e5979b55"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4011,7 +4011,7 @@
       "id": 103,
       "type": 2,
       "title": "Changedetection",
-      "version": "0.71.3",
+      "version": "0.71.4",
       "categories": [
         "Automatisation"
       ],
@@ -4021,7 +4021,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/changedetection.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4036,7 +4036,7 @@
       "id": 104,
       "type": 2,
       "title": "Coolify",
-      "version": "4.7.10",
+      "version": "4.7.12",
       "categories": [
         "Développement"
       ],
@@ -4046,7 +4046,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/coolify.yml",
-        "commit": "856bc879456e690e2ecec19f4445a78a6946a2d0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4149,7 +4149,7 @@
       "id": 109,
       "type": 2,
       "title": "Documenso",
-      "version": "2.22.0",
+      "version": "2.23.1",
       "categories": [
         "Documents"
       ],
@@ -4159,14 +4159,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/documenso.yml",
-        "commit": "8a9db58cf960718e941a861570ba3057d304e399"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 110,
       "type": 2,
       "title": "EspoCRM",
-      "version": "10.1.6",
+      "version": "10.1.7",
       "categories": [
         "Vente"
       ],
@@ -4176,7 +4176,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/espocrm.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4316,7 +4316,7 @@
       "id": 118,
       "type": 2,
       "title": "Forgejo",
-      "version": "17.0.3",
+      "version": "17.0.4",
       "categories": [
         "Développement"
       ],
@@ -4326,7 +4326,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/forgejo.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -4381,7 +4381,7 @@
       "id": 121,
       "type": 2,
       "title": "Ghostfolio",
-      "version": "3.105.0",
+      "version": "3.106.0",
       "categories": [
         "Finance"
       ],
@@ -4391,14 +4391,14 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/ghostfolio.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
       "id": 122,
       "type": 2,
       "title": "GitLab",
-      "version": "19.6.3",
+      "version": "19.7.0",
       "categories": [
         "Développement"
       ],
@@ -4408,7 +4408,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/gitlab.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4482,7 +4482,7 @@
       "id": 126,
       "type": 2,
       "title": "Hasura",
-      "version": "2.51.9",
+      "version": "2.51.10",
       "categories": [
         "Développement"
       ],
@@ -4492,7 +4492,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/hasura.yml",
-        "commit": "f681145064151b695e487ca3f44a2de038572818"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4558,7 +4558,7 @@
       "id": 130,
       "type": 2,
       "title": "Immich",
-      "version": "3.4.2",
+      "version": "3.4.3",
       "categories": [
         "Stockage"
       ],
@@ -4568,7 +4568,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/immich.yml",
-        "commit": "f3d1c1982f6d0418905d8dd592dd1436633fc0f7"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -4592,7 +4592,7 @@
       "id": 132,
       "type": 2,
       "title": "Jackett",
-      "version": "0.25.153",
+      "version": "0.25.212",
       "categories": [
         "Recherche"
       ],
@@ -4602,7 +4602,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jackett.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -4626,7 +4626,7 @@
       "id": 134,
       "type": 2,
       "title": "Jenkins",
-      "version": "2.594",
+      "version": "2.595",
       "categories": [
         "Développement"
       ],
@@ -4636,7 +4636,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jenkins.yml",
-        "commit": "02275ae2b1152feadad469d1b88a8cd363ceea7b"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     },
     {
@@ -4719,7 +4719,7 @@
       "id": 139,
       "type": 2,
       "title": "Langflow",
-      "version": "1.14.0",
+      "version": "1.14.1",
       "categories": [
         "IA"
       ],
@@ -4729,7 +4729,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/langflow.yml",
-        "commit": "02275ae2b1152feadad469d1b88a8cd363ceea7b"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4873,7 +4873,7 @@
       "id": 146,
       "type": 2,
       "title": "Ollama",
-      "version": "0.40.22",
+      "version": "0.40.24",
       "categories": [
         "IA"
       ],
@@ -4883,7 +4883,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/ollama.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4946,7 +4946,7 @@
       "id": 149,
       "type": 2,
       "title": "Openwebui",
-      "version": "0.14.0",
+      "version": "0.14.3",
       "categories": [
         "IA"
       ],
@@ -4956,7 +4956,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/openwebui.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -4977,7 +4977,7 @@
       "id": 150,
       "type": 2,
       "title": "Paperless",
-      "version": "3.6.0",
+      "version": "3.6.2",
       "categories": [
         "Documents"
       ],
@@ -4987,7 +4987,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/paperless.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       },
       "env": [
         {
@@ -5438,7 +5438,7 @@
       "id": 174,
       "type": 2,
       "title": "PocketID",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "categories": [
         "Sécurité"
       ],
@@ -5448,7 +5448,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/pocketid.yml",
-        "commit": "e0e6efd33cf865fe136c887fcfcd21cf9d0593fb"
+        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
       }
     }
   ]
