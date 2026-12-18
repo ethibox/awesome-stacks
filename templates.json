@@ -3147,7 +3147,7 @@
       "id": 78,
       "type": 2,
       "title": "Keycloak",
-      "version": "26.8.2",
+      "version": "26.8.3",
       "categories": [
         "Sécurité"
       ],
@@ -3157,7 +3157,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/keycloak.yml",
-        "commit": "a0d3f26fc4c1bee2aa2c18e210490d6e285f9fd0"
+        "commit": "4749295398c5d18a7510a1d0ff6721d5fce08f19"
       },
       "env": [
         {
