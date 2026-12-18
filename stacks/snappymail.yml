@@ -3,7 +3,7 @@
 
 services:
   snappymail:
-    image: djmaze/snappymail:${VERSION:-v3.3.1}
+    image: djmaze/snappymail:${VERSION:-v3.3.3.1}
     volumes:
       - ${VOLUME_PATH}snappymail:/var/lib/snappymail
     deploy:

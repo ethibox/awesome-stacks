@@ -2,7 +2,7 @@
 
 services:
   server:
-    image: &image ghcr.io/goauthentik/server:${VERSION:-2026.11.0}
+    image: &image ghcr.io/goauthentik/server:${VERSION:-2026.11.1}
     environment: &environment
       - AUTHENTIK_POSTGRESQL__HOST=postgres
       - AUTHENTIK_POSTGRESQL__USER=${POSTGRES_USER:-authentik}

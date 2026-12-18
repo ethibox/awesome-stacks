@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/paperless-ngx/paperless-ngx:${VERSION:-3.6.0}
+    image: ghcr.io/paperless-ngx/paperless-ngx:${VERSION:-3.6.2}
     environment:
       - PAPERLESS_URL=https://${DOMAIN:-paperless.localhost}
       - PAPERLESS_SECRET_KEY=${SECRET_KEY:?}

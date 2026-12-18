@@ -2,7 +2,7 @@
 
 services:
   server:
-    image: ghcr.io/immich-app/immich-server:${VERSION:-v3.4.2}
+    image: ghcr.io/immich-app/immich-server:${VERSION:-v3.4.3}
     environment:
       - DB_USERNAME=immich
       - DB_HOSTNAME=postgres

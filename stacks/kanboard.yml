@@ -2,7 +2,7 @@
 
 services:
   kanboard:
-    image: kanboard/kanboard:${VERSION:-v1.2.58}
+    image: kanboard/kanboard:${VERSION:-v1.2.59}
     environment:
       - PLUGIN_INSTALLER=true
       - MAIL_TRANSPORT=${MAIL_TRANSPORT:-smtp}

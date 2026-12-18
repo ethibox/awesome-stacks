@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/pocket-id/pocket-id:${VERSION:-v3.1.0}
+    image: ghcr.io/pocket-id/pocket-id:${VERSION:-v3.2.0}
     environment:
       - APP_URL=https://${DOMAIN:-pocketid.localhost}
       - ENCRYPTION_KEY=${ENCRYPTION_KEY:?}

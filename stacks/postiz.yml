@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: ghcr.io/gitroomhq/postiz-app:${VERSION:-v2.26.4}
+    image: ghcr.io/gitroomhq/postiz-app:${VERSION:-v2.30.0}
     environment:
       - MAIN_URL=https://${DOMAIN:-postiz.localhost}
       - FRONTEND_URL=https://${DOMAIN:-postiz.localhost}

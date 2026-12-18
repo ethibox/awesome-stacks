@@ -11,7 +11,7 @@ services:
         condition: on-failure
 
   app:
-    image: vikunja/vikunja:${VERSION:-2.8.0}
+    image: vikunja/vikunja:${VERSION:-2.9.1}
     environment:
       - VIKUNJA_DATABASE_TYPE=mysql
       - VIKUNJA_DATABASE_HOST=mariadb

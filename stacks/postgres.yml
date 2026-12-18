@@ -2,7 +2,7 @@
 
 services:
   postgres:
-    image: postgres:${VERSION:-16-alpine}
+    image: postgres:${VERSION:-16.16-alpine}
     environment:
       - POSTGRES_DB=${POSTGRES_DB:-postgres}
       - POSTGRES_USER=${POSTGRES_USER:-postgres}

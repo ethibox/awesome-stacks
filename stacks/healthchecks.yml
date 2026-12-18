@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: healthchecks/healthchecks:${VERSION:-v5.0.3}
+    image: healthchecks/healthchecks:${VERSION:-v5.1}
     command: bash -c 'while !</dev/tcp/postgres/5432; do sleep 1; done; /opt/healthchecks/run.sh'
     environment:
       - ALLOWED_HOSTS=${DOMAIN:-healthchecks.localhost}
