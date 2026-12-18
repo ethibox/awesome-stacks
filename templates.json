@@ -511,7 +511,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/peertube.yml",
-        "commit": "5cafa7d0cf55fde8ad1bdeaa6cdf4f43f336dfc0"
+        "commit": "2a9739322592130b6ae233c7c954bb16606a9e6c"
       },
       "env": [
         {
