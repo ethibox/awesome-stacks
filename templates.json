@@ -1002,7 +1002,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/castopod.yml",
-        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
+        "commit": "b934b137eb753efcb628c2826640311e8ac81373"
       },
       "env": [
         {
