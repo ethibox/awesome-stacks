@@ -45,8 +45,8 @@ services:
         define('DISABLE_WP_CRON', getenv('DISABLE_WP_CRON'));
         define('WP_HOME', getenv('WP_HOME'));
         define('WP_SITEURL', getenv('WP_SITEURL'));
-      WP_HOME: https://${DOMAIN:-wordpress.localhost}
-      WP_SITEURL: https://${DOMAIN:-wordpress.localhost}
+      WP_HOME: https://${WP_SUBDOMAIN}${DOMAIN:-wordpress.localhost}
+      WP_SITEURL: https://${WP_SUBDOMAIN}${DOMAIN:-wordpress.localhost}
       WP_UPLOAD_MAX_FILESIZE: ${WP_UPLOAD_MAX_FILESIZE:-256M}
       WP_MAX_EXECUTION_TIME: ${WP_MAX_EXECUTION_TIME:-300}
       WP_MEMORY_LIMIT: ${WP_MEMORY_LIMIT:-256M}
