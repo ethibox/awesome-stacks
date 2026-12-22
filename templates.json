@@ -386,7 +386,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wordpress.yml",
-        "commit": "02275ae2b1152feadad469d1b88a8cd363ceea7b"
+        "commit": "2f21c5ebb3f8b29f68d572290f654a36fb01c9cc"
       }
     },
     {
