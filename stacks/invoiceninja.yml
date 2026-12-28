@@ -32,7 +32,7 @@ services:
       - traefik
 
   app:
-    image: ${IMAGE:-invoiceninja/invoiceninja}:${VERSION:-5.14.1}
+    image: ${IMAGE:-invoiceninja/invoiceninja}:${VERSION:-5.14.1-1}
     volumes:
       - ${VOLUME_PATH}data:/var/www/app/public
       - ${VOLUME_PATH}storage:/var/www/app/storage

@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: dgtlmoon/changedetection.io:${VERSION:-0.71.4}
+    image: dgtlmoon/changedetection.io:${VERSION:-0.71.5}
     command:
       - python
       - -c

@@ -11,7 +11,7 @@ services:
         condition: on-failure
 
   web:
-    image: outlinewiki/outline:${VERSION:-1.13.0}
+    image: outlinewiki/outline:${VERSION:-1.14.1}
     environment:
       - PORT=3000
       - PGSSLMODE=disable

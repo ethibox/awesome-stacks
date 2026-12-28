@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: &image loomio/loomio:${VERSION:-3.19.1}
+    image: &image loomio/loomio:${VERSION:-3.23.0}
     environment: &environment
       - CANONICAL_HOST=${DOMAIN:-loomio.localhost}
       - PUBLIC_APP_URL=https://${DOMAIN:-loomio.localhost}

@@ -14,7 +14,7 @@ services:
         condition: on-failure
 
   web:
-    image: ghcr.io/jitsi/web:${VERSION:-stable-11509}
+    image: ghcr.io/jitsi/web:${VERSION:-stable-11653}
     environment: &environment
       - TZ=Europe/Paris
       - JVB_PORT=${JVB_PORT:-10000}
@@ -53,7 +53,7 @@ services:
       - internal
 
   prosody:
-    image: ghcr.io/jitsi/prosody:${VERSION:-stable-11509}
+    image: ghcr.io/jitsi/prosody:${VERSION:-stable-11653}
     environment: *environment
     volumes:
       - ${VOLUME_PATH}prosody:/var/lib/prosody
@@ -67,7 +67,7 @@ services:
           - ${XMPP_SERVER:-xmpp.meet.jitsi}
 
   jicofo:
-    image: ghcr.io/jitsi/jicofo:${VERSION:-stable-11509}
+    image: ghcr.io/jitsi/jicofo:${VERSION:-stable-11653}
     environment: *environment
     volumes:
       - ${VOLUME_PATH}jicofo:/config
@@ -79,7 +79,7 @@ services:
       - internal
 
   jvb:
-    image: ghcr.io/jitsi/jvb:${VERSION:-stable-11509}
+    image: ghcr.io/jitsi/jvb:${VERSION:-stable-11653}
     environment: *environment
     volumes:
       - ${VOLUME_PATH}jvb:/config
