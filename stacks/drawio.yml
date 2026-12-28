@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: jgraph/drawio:${VERSION:-32.8.8}
+    image: jgraph/drawio:${VERSION:-33.0.9}
     deploy:
       resources:
         limits:
