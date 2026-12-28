@@ -804,7 +804,7 @@
       "id": 16,
       "type": 2,
       "title": "Wekan",
-      "version": "13.99",
+      "version": "14.05",
       "categories": [
         "Projets"
       ],
@@ -814,7 +814,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wekan.yml",
-        "commit": "028c94806ff38a172d15e89c8fc64ba66b5fc550"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       },
       "env": [
         {
@@ -3251,7 +3251,7 @@
       "id": 81,
       "type": 2,
       "title": "Drawio",
-      "version": "32.8.8",
+      "version": "33.0.9",
       "categories": [
         "Docs"
       ],
@@ -3261,7 +3261,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/drawio.yml",
-        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       }
     },
     {
@@ -4265,7 +4265,7 @@
       "id": 115,
       "type": 2,
       "title": "FileGator",
-      "version": "7.16.9",
+      "version": "8.2.0",
       "categories": [
         "Stockage"
       ],
@@ -4275,7 +4275,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/filegator.yml",
-        "commit": "3dc79654a437fba6419b20f9bc1dd83aa96c77f1"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       }
     },
     {
@@ -4558,7 +4558,7 @@
       "id": 130,
       "type": 2,
       "title": "Immich",
-      "version": "3.4.3",
+      "version": "4.0.1",
       "categories": [
         "Stockage"
       ],
@@ -4568,7 +4568,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/immich.yml",
-        "commit": "9990ee31d1aec2c8cdc79abab410fd5cc8a8a243"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       }
     },
     {
@@ -4677,7 +4677,7 @@
       "id": 137,
       "type": 2,
       "title": "Khoj",
-      "version": "1.42.10",
+      "version": "2.0.0",
       "categories": [
         "IA"
       ],
@@ -4687,7 +4687,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/khoj.yml",
-        "commit": "e2ae5e6abf7f11acd4179b70ab2e2ea40d1959a1"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       },
       "env": [
         {
@@ -4801,7 +4801,7 @@
       "id": 143,
       "type": 2,
       "title": "Monica",
-      "version": "5.0",
+      "version": "6.0.0",
       "categories": [
         "Social"
       ],
@@ -4811,7 +4811,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/monica.yml",
-        "commit": "3ef33ce1b6a748c6e5a623c576ab02d06795220c"
+        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
       }
     },
     {
