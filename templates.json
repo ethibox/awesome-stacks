@@ -12,6 +12,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/nextcloud.png",
       "website": "https://nextcloud.com",
+      "advisories": [
+        "https://github.com/nextcloud/security-advisories"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/nextcloud.yml",
@@ -128,6 +131,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/kanboard.png",
       "website": "https://kanboard.org",
+      "advisories": [
+        "https://github.com/kanboard/kanboard"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/kanboard.yml",
@@ -247,6 +253,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/discourse.png",
       "website": "https://www.discourse.org",
+      "advisories": [
+        "https://github.com/discourse/discourse"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/discourse.yml",
@@ -301,6 +310,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/mastodon.png",
       "website": "https://joinmastodon.org",
+      "advisories": [
+        "https://github.com/mastodon/mastodon"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mastodon.yml",
@@ -383,6 +395,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/wordpress.png",
       "website": "https://fr.wordpress.com",
+      "advisories": [
+        "https://github.com/WordPress/wordpress-develop"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wordpress.yml",
@@ -400,6 +415,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/formbricks.png",
       "website": "https://formbricks.com/",
+      "advisories": [
+        "https://github.com/formbricks/formbricks"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/formbricks.yml",
@@ -473,6 +491,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/zammad.png",
       "website": "https://zammad.org",
+      "advisories": [
+        "https://github.com/zammad/zammad"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/zammad.yml",
@@ -490,6 +511,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/rocketchat.png",
       "website": "https://rocket.chat",
+      "advisories": [
+        "https://github.com/RocketChat/Rocket.Chat"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/rocketchat.yml",
@@ -508,6 +532,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/peertube.png",
       "website": "https://joinpeertube.org",
+      "advisories": [
+        "https://github.com/Chocobozzz/PeerTube"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/peertube.yml",
@@ -584,6 +611,9 @@
       "enabled": false,
       "logo": "https://ethibox.fr/images/logos/n8n.png",
       "website": "https://n8n.io/",
+      "advisories": [
+        "https://github.com/n8n-io/n8n"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/n8n.yml",
@@ -730,6 +760,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/chatwoot.png",
       "website": "https://www.chatwoot.com/",
+      "advisories": [
+        "https://github.com/chatwoot/chatwoot"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/chatwoot.yml",
@@ -811,6 +844,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/wekan.png",
       "website": "https://wekan.github.io",
+      "advisories": [
+        "https://github.com/wekan/wekan"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wekan.yml",
@@ -932,6 +968,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/etherpad.png",
       "website": "https://etherpad.org",
+      "advisories": [
+        "https://github.com/ether/etherpad-lite"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/etherpad.yml",
@@ -963,6 +1002,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/ghost.png",
       "website": "https://ghost.org",
+      "advisories": [
+        "https://github.com/TryGhost/Ghost"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/ghost.yml",
@@ -1030,6 +1072,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/taiga.png",
       "website": "https://taiga.io",
+      "advisories": [
+        "https://github.com/taigaio/taiga-back"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/taiga.yml",
@@ -1071,6 +1116,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/mautic.png",
       "website": "https://www.mautic.org",
+      "advisories": [
+        "https://github.com/mautic/mautic"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/mautic.yml",
@@ -1109,6 +1157,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/dolibarr.png",
       "website": "https://www.dolibarr.org",
+      "advisories": [
+        "https://github.com/Dolibarr/dolibarr"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/dolibarr.yml",
@@ -1140,6 +1191,10 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/element.png",
       "website": "https://element.io",
+      "advisories": [
+        "https://github.com/element-hq/element-web",
+        "https://github.com/element-hq/synapse"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/element.yml",
@@ -1157,6 +1212,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/metabase.png",
       "website": "https://www.metabase.com",
+      "advisories": [
+        "https://github.com/metabase/metabase"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/metabase.yml",
@@ -1205,6 +1263,9 @@
       "enabled": false,
       "logo": "https://ethibox.fr/images/logos/flarum.png",
       "website": "https://flarum.org",
+      "advisories": [
+        "https://github.com/flarum/framework"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/flarum.yml",
@@ -1237,6 +1298,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/jitsi.png",
       "website": "https://meet.jit.si",
+      "advisories": [
+        "https://github.com/jitsi/jitsi-meet"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/jitsi.yml",
@@ -1271,6 +1335,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/prestashop.png",
       "website": "https://www.prestashop.com",
+      "advisories": [
+        "https://github.com/PrestaShop/PrestaShop"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/prestashop.yml",
@@ -1384,6 +1451,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/pixelfed.png",
       "website": "https://pixelfed.org",
+      "advisories": [
+        "https://github.com/pixelfed/pixelfed"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/pixelfed.yml",
@@ -1525,6 +1595,10 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/suitecrm.png",
       "website": "https://suitecrm.com",
+      "advisories": [
+        "https://github.com/SuiteCRM/SuiteCRM-Core",
+        "https://github.com/SuiteCRM/SuiteCRM"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/suitecrm.yml",
@@ -1560,6 +1634,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/wikijs.png",
       "website": "https://wiki.js.org",
+      "advisories": [
+        "https://github.com/requarks/wiki"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wikijs.yml",
@@ -1665,6 +1742,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/wallabag.png",
       "website": "https://www.wallabag.it/fr/",
+      "advisories": [
+        "https://github.com/wallabag/wallabag"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wallabag.yml",
@@ -1953,6 +2033,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/freescout.png",
       "website": "https://freescout.net/",
+      "advisories": [
+        "https://github.com/freescout-help-desk/freescout"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/freescout.yml",
@@ -2161,6 +2244,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/grist.png",
       "website": "https://www.getgrist.com/",
+      "advisories": [
+        "https://github.com/gristlabs/grist-core"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/grist.yml",
@@ -2307,6 +2393,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/bookstack.png",
       "website": "https://bookstackapp.com/",
+      "advisories": [
+        "https://github.com/BookStackApp/BookStack"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/bookstack.yml",
@@ -2504,6 +2593,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/piwigo.png",
       "website": "https://fr.piwigo.org/",
+      "advisories": [
+        "https://github.com/Piwigo/Piwigo"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/piwigo.yml",
@@ -2565,6 +2657,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/vaultwarden.png",
       "website": "https://github.com/dani-garcia/vaultwarden",
+      "advisories": [
+        "https://github.com/dani-garcia/vaultwarden"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/vaultwarden.yml",
@@ -2590,6 +2685,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/memos.png",
       "website": "https://usememos.com/",
+      "advisories": [
+        "https://github.com/usememos/memos"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/memos.yml",
@@ -2710,6 +2808,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/listmonk.png",
       "website": "https://listmonk.app/",
+      "advisories": [
+        "https://github.com/knadh/listmonk"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/listmonk.yml",
@@ -2741,6 +2842,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/rallly.png",
       "website": "https://rallly.co/",
+      "advisories": [
+        "https://github.com/lukevella/rallly"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/rallly.yml",
@@ -2842,6 +2946,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/activepieces.png",
       "website": "https://activepieces.com",
+      "advisories": [
+        "https://github.com/activepieces/activepieces"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/activepieces.yml",
@@ -2859,6 +2966,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/postiz.png",
       "website": "https://postiz.com/",
+      "advisories": [
+        "https://github.com/gitroomhq/postiz-app"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/postiz.yml",
@@ -2877,6 +2987,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/twenty.png",
       "website": "https://twenty.com",
+      "advisories": [
+        "https://github.com/twentyhq/twenty"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/twenty.yml",
@@ -2912,6 +3025,9 @@
       "enabled": false,
       "logo": "https://ethibox.fr/images/logos/outline.png",
       "website": "https://getoutline.com",
+      "advisories": [
+        "https://github.com/outline/outline"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/outline.yml",
@@ -2977,6 +3093,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/teable.png",
       "website": "https://teable.io/",
+      "advisories": [
+        "https://github.com/teableio/teable"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/teable.yml",
@@ -2994,6 +3113,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/vikunja.png",
       "website": "https://vikunja.io/",
+      "advisories": [
+        "https://github.com/go-vikunja/vikunja"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/vikunja.yml",
@@ -3104,6 +3226,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/umami.png",
       "website": "https://umami.is",
+      "advisories": [
+        "https://github.com/umami-software/umami"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/umami.yml",
@@ -3154,6 +3279,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/keycloak.png",
       "website": "https://keycloak.org",
+      "advisories": [
+        "https://github.com/keycloak/keycloak"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/keycloak.yml",
@@ -3275,6 +3403,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/healthchecks.png",
       "website": "https://healthchecks.io",
+      "advisories": [
+        "https://github.com/healthchecks/healthchecks"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/healthchecks.yml",
@@ -3445,6 +3576,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/solidtime.png",
       "website": "https://solidtime.io",
+      "advisories": [
+        "https://github.com/solidtime-io/solidtime"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/solidtime.yml",
@@ -3503,6 +3637,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/uptime-kuma.png",
       "website": "https://uptime.kuma.pet",
+      "advisories": [
+        "https://github.com/louislam/uptime-kuma"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/uptime-kuma.yml",
@@ -3520,6 +3657,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/affine.png",
       "website": "https://affine.pro",
+      "advisories": [
+        "https://github.com/toeverything/AFFiNE"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/affine.yml",
@@ -3554,6 +3694,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/docuseal.png",
       "website": "https://docuseal.com",
+      "advisories": [
+        "https://github.com/docusealco/docuseal"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/docuseal.yml",
@@ -4133,6 +4276,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/docmost.png",
       "website": "https://docmost.com",
+      "advisories": [
+        "https://github.com/docmost/docmost"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/docmost.yml",
@@ -5445,6 +5591,9 @@
       "enabled": true,
       "logo": "https://ethibox.fr/images/logos/pocketid.png",
       "website": "https://pocket-id.org",
+      "advisories": [
+        "https://github.com/pocket-id/pocket-id"
+      ],
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/pocketid.yml",
