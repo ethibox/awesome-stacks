@@ -837,7 +837,7 @@
       "id": 16,
       "type": 2,
       "title": "Wekan",
-      "version": "14.05",
+      "version": "14.11",
       "categories": [
         "Projets"
       ],
@@ -850,7 +850,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/wekan.yml",
-        "commit": "f7252e0ca5757bf508c6947fc60639f87d4bae10"
+        "commit": "499ed472697b847f34f5d0861cbf7398d6e9e377"
       },
       "env": [
         {
