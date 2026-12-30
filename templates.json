@@ -883,7 +883,7 @@
       "id": 17,
       "type": 2,
       "title": "Invoice-ninja",
-      "version": "5.14.1",
+      "version": "5.14.3",
       "categories": [
         "Finance"
       ],
@@ -893,7 +893,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/invoiceninja.yml",
-        "commit": "028c94806ff38a172d15e89c8fc64ba66b5fc550"
+        "commit": "ecbf2675efe7dab2fbfb21074292399b42a0e679"
       },
       "env": [
         {
