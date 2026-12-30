@@ -8,6 +8,7 @@ services:
       - -ec
       - |
         rm -f /etc/runit/1.d/install-ssl
+        /etc/runit/1.d/00-ensure-links
         cd /var/www/discourse
         su discourse -c 'bundle exec rake db:migrate'
         su discourse -c 'bundle exec rails runner -' <<'RUBY'
