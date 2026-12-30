@@ -259,7 +259,7 @@
       "repository": {
         "url": "https://github.com/ethibox/awesome-stacks",
         "stackfile": "stacks/discourse.yml",
-        "commit": "028c94806ff38a172d15e89c8fc64ba66b5fc550"
+        "commit": "b99947dc82032ea906fa9240f26a8a171d8fdc43"
       },
       "env": [
         {
