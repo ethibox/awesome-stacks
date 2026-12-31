@@ -16,7 +16,7 @@ services:
           exit if User.find_by_email(email)
           admin = User.create!(username: "admin", email: email, password: ENV["ADMIN_PASSWORD"])
           admin.grant_admin!
-          admin.activate
+          admin.activate(keep_password: true)
         RUBY
         exec /sbin/boot
     volumes:
