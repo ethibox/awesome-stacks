@@ -1,0 +1,35 @@
+# DOMAIN=example.com WIREGUARD_CONF=/path/to/wg0.conf docker stack deploy -c qbittorrent.yml qbittorrent
+
+services:
+  web:
+    image: ghcr.io/hotio/qbittorrent:${VERSION:-release-v5.3.2}
+    environment:
+      - VPN_ENABLED=true
+      - VPN_PROVIDER=${VPN_PROVIDER:-generic}
+      - VPN_AUTO_PORT_FORWARD=${VPN_AUTO_PORT_FORWARD:-false}
+    volumes:
+      - ${VOLUME_PATH}data:/config
+    secrets:
+      - {source: wireguard, target: /config/wireguard/wg0.conf}
+    cap_add:
+      - NET_ADMIN
+    deploy:
+      resources:
+        limits:
+          memory: ${MEMORY_LIMIT:-2G}
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.qbittorrent-${NUMBER:-1}.rule=Host(`${DOMAIN:-qbittorrent.localhost}`)
+        - traefik.http.services.qbittorrent-${NUMBER:-1}.loadbalancer.server.port=8080
+
+volumes:
+  data:
+
+secrets:
+  wireguard:
+    file: ${WIREGUARD_CONF:?}
+
+networks:
+  default:
+    external: true
+    name: traefik-net
