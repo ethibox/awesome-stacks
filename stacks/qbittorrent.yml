@@ -9,6 +9,7 @@ services:
       - VPN_AUTO_PORT_FORWARD=${VPN_AUTO_PORT_FORWARD:-false}
     volumes:
       - ${VOLUME_PATH}data:/config
+      - ${DOWNLOADS_PATH:-downloads}:/downloads
     secrets:
       - {source: wireguard, target: /config/wireguard/wg0.conf}
     cap_add:
@@ -24,6 +25,7 @@ services:
 
 volumes:
   data:
+  downloads:
 
 secrets:
   wireguard:
