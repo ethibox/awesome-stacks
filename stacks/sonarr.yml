@@ -4,12 +4,13 @@ services:
   web:
     image: linuxserver/sonarr:${VERSION:-4.0.20}
     environment:
-      - PUID=0
-      - PGID=0
+      - PUID=1000
+      - PGID=1000
       - SONARR__LOG__ANALYTICSENABLED=false
     volumes:
       - ${VOLUME_PATH}config:/config
-      - ${VOLUME_PATH}media:/media
+      - ${VOLUME_PATH}media:/config/media
+      - ${DOWNLOADS_PATH:-downloads}:/downloads
     deploy:
       resources:
         limits:
@@ -22,6 +23,7 @@ services:
 volumes:
   config:
   media:
+  downloads:
 
 networks:
   default:
