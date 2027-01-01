@@ -1,0 +1,25 @@
+# DOMAIN=example.com docker stack deploy -c prowlarr.yml prowlarr
+
+services:
+  web:
+    image: linuxserver/prowlarr:${VERSION:-3.2.1}
+    environment:
+      - PROWLARR__LOG__ANALYTICSENABLED=false
+    volumes:
+      - ${VOLUME_PATH}config:/config
+    deploy:
+      resources:
+        limits:
+          memory: ${MEMORY_LIMIT:-2G}
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.prowlarr-${NUMBER:-1}.rule=Host(`${DOMAIN:-prowlarr.localhost}`)
+        - traefik.http.services.prowlarr-${NUMBER:-1}.loadbalancer.server.port=9696
+
+volumes:
+  config:
+
+networks:
+  default:
+    external: true
+    name: traefik-net
