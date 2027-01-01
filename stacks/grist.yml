@@ -2,7 +2,7 @@
 
 services:
   web:
-    image: gristlabs/grist:${VERSION:-1.7.23}
+    image: gristlabs/grist:${VERSION:-1.7.24}
     command:
       - /bin/sh
       - -c

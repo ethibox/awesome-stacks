@@ -2,7 +2,7 @@
 
 services:
   app:
-    image: espocrm/espocrm:${VERSION:-10.1.10-apache}
+    image: espocrm/espocrm:${VERSION:-10.1.11-apache}
     volumes:
       - ${VOLUME_PATH}espocrm:/var/www/html
     environment:

@@ -2,7 +2,7 @@
 
 services:
   kutt:
-    image: kutt/kutt:${VERSION:-v3.2.7}
+    image: kutt/kutt:${VERSION:-v3.2.10}
     command: ["./wait-for-it.sh", "postgres:5432", "--", "npm", "start"]
     environment:
       - SITE_NAME=${SITE_NAME:-Kutt}
